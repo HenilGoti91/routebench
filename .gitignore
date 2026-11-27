@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Downloaded map data and caches
+data/raw/*
+!data/raw/README.md
+data/cache/*
+!data/cache/.gitkeep
+*.graphml
+*.osm.pbf
+*.gpkg
+*.sqlite
+
+# Editor and OS
+.DS_Store
+.vscode/
+.idea/
+*.egg-info/
