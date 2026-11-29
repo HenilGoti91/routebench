@@ -1,0 +1,11 @@
+dataset:
+  path: null
+  type: amazon
+algorithms:
+  - reference
+  - nearest_neighbor
+  - two_opt
+  - ortools
+repeats: 5
+seed: 0
+cost_scale: 1000000

@@ -5,19 +5,23 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "routebench"
 version = "0.1.0"
-description = "An interactive benchmark of route-sequencing algorithms on OpenStreetMap roads."
+description = "A reproducible benchmark for last-mile route sequencing"
 readme = "README.md"
 requires-python = ">=3.11"
+license = {text = "MIT"}
 dependencies = [
-    "folium",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "PyYAML>=6.0",
+    "duckdb>=1.0",
+    "pyarrow>=16",
+    "ortools>=9.10",
     "networkx",
-    "osmnx",
-    "ortools",
-    "pandas",
-    "plotly",
-    "pyyaml",
-    "streamlit",
-    "streamlit-folium",
+    "streamlit>=1.35",
+    "plotly>=5.22",
+    "osmnx>=2.0",
+    "folium>=0.17",
+    "streamlit-folium>=0.20",
 ]
 
 [project.optional-dependencies]
@@ -25,17 +29,3 @@ dev = [
     "pytest",
     "ruff",
 ]
-
-[tool.setuptools.packages.find]
-where = ["src"]
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
-addopts = "-ra"
-
-[tool.ruff]
-line-length = 100
-target-version = "py311"
-
-[tool.ruff.lint]
-select = ["E", "F", "I"]

@@ -1,0 +1,25 @@
+{
+  "row_count": 2,
+  "dataset_versions": [
+    "local_toy"
+  ],
+  "by_algorithm": {
+    "nearest_neighbor": {
+      "row_count": 1,
+      "cost_median": 13.0,
+      "cost_min": 13.0,
+      "cost_max": 13.0,
+      "runtime_median_seconds": 2.325000014025136e-05
+    },
+    "two_opt": {
+      "row_count": 1,
+      "cost_median": 6.0,
+      "cost_min": 6.0,
+      "cost_max": 6.0,
+      "runtime_median_seconds": 7.337499982895679e-05
+    }
+  },
+  "paired_improvement_over_nearest_neighbor_median": {
+    "two_opt": 7.0
+  }
+}

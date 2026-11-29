@@ -1,0 +1,260 @@
+{
+  "bucket": "amazon-last-mile-challenges",
+  "prefix": "almrrc2021",
+  "file_count": 42,
+  "total_bytes": 3338803214,
+  "objects": [
+    {
+      "key": "almrrc2021/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-27T16:14:03+00:00"
+    },
+    {
+      "key": "almrrc2021/License.txt",
+      "size": 19342,
+      "etag": "7bcf11a03aa3e77c7bdd7f38595f376d",
+      "last_modified": "2022-05-28T04:33:52+00:00"
+    },
+    {
+      "key": "almrrc2021/Readme.txt",
+      "size": 422,
+      "etag": "21627a3d923163c0284c34c651bbe97b",
+      "last_modified": "2022-05-28T04:34:03+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T02:29:00+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T02:29:37+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/eval_package_data.json",
+      "size": 166201035,
+      "etag": "3194b82dc5bea9f62aa80d14416af341-10",
+      "last_modified": "2022-06-03T03:09:45+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/eval_route_data.json",
+      "size": 37777768,
+      "etag": "e855c8b922735ea108eea64d50a45f70-3",
+      "last_modified": "2022-06-03T03:09:45+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_apply_inputs/eval_travel_times.json",
+      "size": 843104906,
+      "etag": "46e2eb38ca63c18562858642e8cabd5c-50",
+      "last_modified": "2022-06-03T03:09:45+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_apply_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T03:08:46+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_build_inputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T03:08:46+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_build_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T03:08:45+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_score_inputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T03:08:45+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_score_inputs/eval_actual_sequences.json",
+      "size": 4625218,
+      "etag": "192b82dc2d238bdf1f335290e229164b",
+      "last_modified": "2022-06-03T03:14:17+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_score_inputs/eval_invalid_sequence_scores.json",
+      "size": 207138,
+      "etag": "d5a2c6f37e21b11e67bff1cd69d9123a",
+      "last_modified": "2022-06-03T03:14:18+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-evaluation/model_score_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T03:10:55+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T02:29:11+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_inputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T04:07:19+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_inputs/new_package_data.json",
+      "size": 717877,
+      "etag": "1b8176db21adf7d138f6057a46fb24db",
+      "last_modified": "2022-06-03T02:49:05+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_inputs/new_route_data.json",
+      "size": 178703,
+      "etag": "ba4b01870e070426df8f534ba9225e0d",
+      "last_modified": "2022-06-03T02:49:06+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_inputs/new_travel_times.json",
+      "size": 4310705,
+      "etag": "47331f99098326d2ff57bc47e6a0f6b0",
+      "last_modified": "2022-06-03T02:49:10+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_inputs/readme.md",
+      "size": 154,
+      "etag": "21769f4b152935cda6b372e31eae4755",
+      "last_modified": "2022-06-03T02:49:11+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T04:07:05+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_outputs/proposed_sequences.json",
+      "size": 3,
+      "etag": "8a80554c91d9fca8acb82f023de02f11",
+      "last_modified": "2022-06-03T02:49:41+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_apply_outputs/readme.md",
+      "size": 78,
+      "etag": "919328df58ab267bf7ae56474a0e0fb0",
+      "last_modified": "2022-06-03T02:49:42+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/actual_sequences.json",
+      "size": 9665078,
+      "etag": "a798e309c2ed6679eba0f0845f76d2e1",
+      "last_modified": "2022-06-03T02:51:31+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/invalid_sequence_scores.json",
+      "size": 414742,
+      "etag": "1c22e6a89308a7c45eeb03fffff6b85d",
+      "last_modified": "2022-06-03T02:51:32+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/package_data.json",
+      "size": 375437806,
+      "etag": "d9920b53d56c162741ee4ec33fa6d70c-22",
+      "last_modified": "2022-06-03T02:51:21+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/readme.md",
+      "size": 74,
+      "etag": "8f8bb8d5c3cfe5460859efd714d209f8",
+      "last_modified": "2022-06-03T02:51:33+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/route_data.json",
+      "size": 78972162,
+      "etag": "0e8e657beecb47250edca6f870817ba3-5",
+      "last_modified": "2022-06-03T02:51:21+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_inputs/travel_times.json",
+      "size": 1817146363,
+      "etag": "9c82a5b38140af9de4a958ec16fda58b-106",
+      "last_modified": "2022-06-03T02:51:21+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T04:07:35+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_build_outputs/readme.md",
+      "size": 372,
+      "etag": "e6a30a7daecc77c6f7790231adf87e93",
+      "last_modified": "2022-06-03T02:57:27+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_inputs/new_actual_sequences.json",
+      "size": 21937,
+      "etag": "76463bb87651206287e51ee5d79c093a",
+      "last_modified": "2022-06-03T02:58:23+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_inputs/new_invalid_sequence_scores.json",
+      "size": 884,
+      "etag": "82836f1f35a3acf3bd4dabbf89dd5e51",
+      "last_modified": "2022-06-03T02:58:23+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_inputs/readme.md",
+      "size": 262,
+      "etag": "44522436e0e8f5561a0b9c38977c563a",
+      "last_modified": "2022-06-03T02:58:24+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_outputs/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-05-28T04:19:54+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_outputs/readme.md",
+      "size": 55,
+      "etag": "b8834df82ffa70c8b33428ca7cf51edf",
+      "last_modified": "2022-06-03T02:58:57+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_outputs/scores.json",
+      "size": 3,
+      "etag": "8a80554c91d9fca8acb82f023de02f11",
+      "last_modified": "2022-06-03T02:58:58+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_timings/",
+      "size": 0,
+      "etag": "d41d8cd98f00b204e9800998ecf8427e",
+      "last_modified": "2022-06-03T02:59:37+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_timings/model_apply_time.json",
+      "size": 3,
+      "etag": "8a80554c91d9fca8acb82f023de02f11",
+      "last_modified": "2022-06-03T02:59:51+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_timings/model_build_time.json",
+      "size": 3,
+      "etag": "8a80554c91d9fca8acb82f023de02f11",
+      "last_modified": "2022-06-03T02:59:51+00:00"
+    },
+    {
+      "key": "almrrc2021/almrrc2021-data-training/model_score_timings/readme.md",
+      "size": 121,
+      "etag": "55473f0055edbadb31fba55b8a66d7b2",
+      "last_modified": "2022-06-03T02:59:52+00:00"
+    }
+  ]
+}

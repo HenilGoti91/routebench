@@ -1,0 +1,9 @@
+dataset:
+  path: tests/fixtures/toy_route.json
+  type: local_toy
+algorithms:
+  - nearest_neighbor
+  - two_opt
+repeats: 1
+seed: 0
+cost_scale: 1

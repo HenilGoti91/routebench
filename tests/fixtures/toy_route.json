@@ -1,0 +1,14 @@
+{
+  "route_id": "toy-four-node",
+  "node_ids": ["0", "1", "2", "3"],
+  "start_node_id": "0",
+  "end_node_id": "0",
+  "cost_unit": "arbitrary",
+  "cost_source": "hand-checkable fixture",
+  "cost_matrix": [
+    [0, 1, 2, 10],
+    [1, 0, 1, 2],
+    [2, 1, 0, 1],
+    [10, 2, 1, 0]
+  ]
+}

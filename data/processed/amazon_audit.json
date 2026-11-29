@@ -1,0 +1,220 @@
+{
+  "status": "sample_audited",
+  "source": {
+    "url": "https://registry.opendata.aws/amazon-last-mile-challenges/",
+    "s3_prefix": "s3://amazon-last-mile-challenges/almrrc2021/",
+    "dataset_version": "almrrc2021",
+    "download_date": "2026-11-27",
+    "license": "CC BY-NC 4.0"
+  },
+  "files": [
+    {
+      "name": "License.txt",
+      "size_bytes": 19342,
+      "sha256": "48f99d700291c586c53ceed67e424e4513ef0a2ba1b61d1472d4113086d820c9"
+    },
+    {
+      "name": "Readme.txt",
+      "size_bytes": 422,
+      "sha256": "1325a6079ad41da79c150dd34bf20b866ce26330e3dac2d28f8753e0f812a54d"
+    },
+    {
+      "name": "inventory.json",
+      "size_bytes": 9159,
+      "sha256": "79633c71dcd6abc9f8a08754c400eeb10c68f11b81f15c9b2d849bcd9955912e"
+    },
+    {
+      "name": "model_score_readme.md",
+      "size_bytes": 262,
+      "sha256": "d1df9989be44dfd81d93a60155ead1f0410c4761572f19d6e48ea9186cac5735"
+    },
+    {
+      "name": "new_actual_sequences.json",
+      "size_bytes": 21937,
+      "sha256": "174625ccf3e0aed722f1129feee558ee5672372a3757d475072f7e04c300c2db"
+    },
+    {
+      "name": "new_package_data.json",
+      "size_bytes": 717877,
+      "sha256": "27fc132c7f9de5498301844e27e0d57eba7898bd2f2a247c51742d5b87400c95"
+    },
+    {
+      "name": "new_route_data.json",
+      "size_bytes": 178703,
+      "sha256": "5b6292cf03ed6abc1a8e37a61405c05e14751dc2820a0856f04fd14563f362a3"
+    },
+    {
+      "name": "new_travel_times.json",
+      "size_bytes": 4310705,
+      "sha256": "3a96c295d70f1eb372c89126e77e69f60d7bb1b9d38b2a913777d9341d560ab6"
+    }
+  ],
+  "route_and_stop_counts": {
+    "route_count": 13,
+    "stop_count_min": 105,
+    "stop_count_median": 158,
+    "stop_count_max": 193
+  },
+  "missing_value_rates": {
+    "route_fields": {
+      "station_code": 0.0,
+      "departure_time_utc": 0.0,
+      "executor_capacity_cm3": 0.0,
+      "stops": 0.0
+    },
+    "package_fields": {
+      "time_window": 0.0,
+      "planned_service_time_seconds": 0.0,
+      "dimensions": 0.0
+    }
+  },
+  "schema": {
+    "route_fields": [
+      "date_YYYY_MM_DD",
+      "departure_time_utc",
+      "executor_capacity_cm3",
+      "station_code",
+      "stops"
+    ],
+    "stop_fields": [
+      "lat",
+      "lng",
+      "type",
+      "zone_id"
+    ],
+    "package_fields": [
+      "dimensions",
+      "planned_service_time_seconds",
+      "time_window"
+    ]
+  },
+  "reference_sequences": {
+    "available": true,
+    "route_count": 13,
+    "format": "stop-id to 1-based rank"
+  },
+  "travel_cost_matrices": {
+    "route_count": 13,
+    "unit": "unverified",
+    "matrix_checks": [
+      {
+        "route_id": "RouteID_15baae2d-bf07-4967-956a-173d4036613f",
+        "size": 193,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 18411
+      },
+      {
+        "route_id": "RouteID_3f166f0e-fd2e-47ab-96a0-6cbc99cc6eef",
+        "size": 166,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 13647
+      },
+      {
+        "route_id": "RouteID_5486294a-503f-4346-b8a9-862e988cbe7c",
+        "size": 151,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 11221
+      },
+      {
+        "route_id": "RouteID_693060a6-88bb-4324-9e9c-925d5240263c",
+        "size": 168,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 13960
+      },
+      {
+        "route_id": "RouteID_7f5d87f0-c39f-434f-bf3f-b159ef321909",
+        "size": 182,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 16423
+      },
+      {
+        "route_id": "RouteID_9475872b-287f-4c2c-8e29-887766a4e090",
+        "size": 187,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 17321
+      },
+      {
+        "route_id": "RouteID_a8f0009d-e50a-49c9-84d3-f9885ad14a54",
+        "size": 140,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 9700
+      },
+      {
+        "route_id": "RouteID_bcc07fea-86d2-41e4-9a58-cfc78956dcc7",
+        "size": 140,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 9707
+      },
+      {
+        "route_id": "RouteID_d1a8c3dd-fa67-455c-a68d-af2fd6aa5d91",
+        "size": 154,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 11753
+      },
+      {
+        "route_id": "RouteID_e6687a05-2453-4edc-b86c-7558ab6d93f6",
+        "size": 105,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 5433
+      },
+      {
+        "route_id": "RouteID_2b8df66d-fcd4-438e-931c-3b84b36a5c6b",
+        "size": 133,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 8742
+      },
+      {
+        "route_id": "RouteID_f3261fad-5f97-44f6-ae7f-cf169f5d6452",
+        "size": 158,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 12371
+      },
+      {
+        "route_id": "RouteID_fffd257c-3041-4736-be7a-5efea8af1173",
+        "size": 174,
+        "square": true,
+        "finite": true,
+        "asymmetric_edge_count": 14879
+      }
+    ]
+  },
+  "coordinates": {
+    "present": true,
+    "mapping_validity": "unverified; dataset coordinates must not be assumed mappable"
+  },
+  "constraints": {
+    "executor_capacity_cm3": "present",
+    "package_time_windows": "present",
+    "planned_service_time_seconds": "present",
+    "package_dimensions": "present",
+    "first_version_support": "not implemented"
+  },
+  "start_end_semantics": {
+    "station_stop_present": true,
+    "station_count_per_route": [
+      1
+    ],
+    "start_location": "unverified",
+    "end_location": "unverified",
+    "open_or_closed": "unverified"
+  },
+  "limitations": [
+    "Audit covers only the small new_* training sample, not the complete dataset.",
+    "Travel-cost unit and start/end semantics were not verified from a complete source document.",
+    "Coordinates are present but anonymized; mapping suitability is unverified.",
+    "Reference sequences are ranks, not proof of optimality.",
+    "Hard constraints are present and are not implemented in the first unconstrained model."
+  ]
+}

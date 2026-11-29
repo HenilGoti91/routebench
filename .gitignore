@@ -1,8 +1,9 @@
 # Python
-__pycache__/
-*.py[cod]
 .venv/
 venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
 .pytest_cache/
 .ruff_cache/
 .coverage
@@ -13,18 +14,15 @@ htmlcov/
 .env.*
 .streamlit/secrets.toml
 
-# Downloaded map data and caches
-data/raw/*
-!data/raw/README.md
-data/cache/*
-!data/cache/.gitkeep
+# Temporary caches and downloaded map data
+cache/
+data/cache/
 *.graphml
 *.osm.pbf
 *.gpkg
-*.sqlite
 
-# Editor and OS
+# Full Amazon challenge downloads; the curated new_* sample stays tracked.
+data/raw/amazon/almrrc2021/almrrc2021-data-training/
+data/raw/amazon/almrrc2021/almrrc2021-data-evaluation/
+
 .DS_Store
-.vscode/
-.idea/
-*.egg-info/
